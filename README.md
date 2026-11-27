@@ -21,7 +21,7 @@ Answers questions across 159 pages of AI governance and digital strategy reports
 From one input, the startup's sector, three AI agents (a researcher, a funding advisor, and a pitch coach) work as a team to produce a pitch deck outline. They share notes through a common memory, send each other questions, and review each other's drafts, coordinated with LangGraph (a framework for building multi-step AI agent workflows). The agents are instructed to label every unverified figure for checking, which held in the demo run (run without web search, so all figures came from the model and were labelled). A limit on review rounds keeps the workflow predictable: when reviewers still had concerns at the limit, the output recorded their open feedback for the founder instead of hiding it.
 `LangGraph` `Azure OpenAI` `Python` `Multi-agent systems`
 
-### [GTM Multi-Agent Planner] (https://github.com/bettes777/gtm-multi-agent-planner))
+### [GTM Multi-Agent Planner](https://github.com/bettes777/gtm-multi-agent-planner)
 Four AI agents (Head Planner, Research, Analyst, Strategy) turn a product brief into a cited market analysis and go-to-market plan, exported to Google Docs. Built twice, in **n8n** and **CrewAI**, around a shared **MCP** research server, then compared on the same brief.
 - Every fact carries an evidence ID; links are verified, and quality gates flag uncited claims
 - 100% question coverage and 0 broken links in the final plans; the CrewAI run finished end to end in 7.3 minutes
