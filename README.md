@@ -26,7 +26,7 @@ Four AI agents (Head Planner, Research, Analyst, Strategy) turn a product brief 
 - Every fact carries an evidence ID; links are verified, and quality gates flag uncited claims
 - 100% question coverage and 0 broken links in the final plans; the CrewAI run finished end to end in 7.3 minutes
 - Redesigned the research step ("search-first") to work within a rate-limited LLM gateway; 15 live issues and fixes documented
-*Stack: Python, CrewAI Flows, n8n, Model Context Protocol, SerpAPI, Azure OpenAI, Google Docs API, Streamlit*
+`Python` `CrewAI Flows` `n8n` `Model Context Protocol` `SerpAPI` `Azure OpenAI` `Google Docs API` `Streamlit`
 
 ## What I focus on
 
