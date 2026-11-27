@@ -23,9 +23,9 @@ From one input, the startup's sector, three AI agents (a researcher, a funding a
 
 ### [GTM Multi-Agent Planner](https://github.com/bettes777/gtm-multi-agent-planner)
 Four AI agents (Head Planner, Research, Analyst, Strategy) turn a product brief into a cited market analysis and go-to-market plan, exported to Google Docs. Built twice, in **n8n** and **CrewAI**, around a shared **MCP** research server, then compared on the same brief.
-- Every fact carries an evidence ID; links are verified, and quality gates flag uncited claims
-- 100% question coverage and 0 broken links in the final plans; the CrewAI run finished end to end in 7.3 minutes
-- Redesigned the research step ("search-first") to work within a rate-limited LLM gateway; 15 live issues and fixes documented
+- Every fact carries an evidence ID; links are verified, and quality gates flag uncited claims.
+- 100% question coverage and 0 broken links in the final plans; the CrewAI run finished end to end in 7.3 minutes.
+- Redesigned the research step ("search-first") to work within a rate-limited LLM gateway; 15 live issues and fixes documented.
 `Python` `CrewAI Flows` `n8n` `Model Context Protocol` `SerpAPI` `Azure OpenAI` `Google Docs API` `Streamlit`
 
 ## What I focus on
